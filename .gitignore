@@ -25,7 +25,12 @@ config/test/smfcfg.test.yaml
 
 # build
 bin/
+bin_v4.2.0_stable/
 run.pid
+
+# config backup
+config_v4.2.0_stable/
+
 # release
 release/src
 
